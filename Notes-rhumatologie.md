@@ -7,6 +7,7 @@
 **Inflammatoire**
 [PR](AAA-Notes-rhumatologie/PR%2014c45f5988be8081b248ecff7e4ab0c8.md)
 [Spondyloarthrites](AAA-Notes-rhumatologie/Spondyloarthrites.md)
+[Œil et rhumatismes inflammatoires chroniques](AAA-Notes-rhumatologie/Oeil-et-rhumatismes-inflammatoires-chroniques.md)
 [PPR](AAA-Notes-rhumatologie/PPR%201d545f5988be80ebaec8d04995865623.md)
 [ACG](AAA-Notes-rhumatologie/ACG.md)
 [Rhumatisme psoriasique](AAA-Notes-rhumatologie/Rhumatisme%20psoriasique.md)
