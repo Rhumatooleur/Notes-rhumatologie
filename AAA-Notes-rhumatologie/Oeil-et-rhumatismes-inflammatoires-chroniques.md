@@ -44,7 +44,8 @@ Milieux transparents permettant le passage des rayons lumineux jusqu'à la réti
   - **paupières** : charpente fibreuse rigide (le **tarse**) et muscle **orbiculaire** (occlusion palpébrale, nerf facial) ; le clignement étale le film lacrymal sur la cornée ;
   - **conjonctive** : recouvre la face interne des paupières (**conjonctive palpébrale** ou tarsale) et la portion antérieure du globe (**conjonctive bulbaire**) jusqu'au limbe sclérocornéen ;
   - **film lacrymal** : humidification permanente de la cornée ; sécrété par la **glande lacrymale principale** (partie supéro-externe de l'orbite) et des glandes accessoires, évacué par les **voies lacrymales** vers les fosses nasales par le **canal lacrymo-nasal**. Une atteinte des glandes lacrymales peut donner un **syndrome sec** (test de Schirmer, break-up time) ; une obstruction des voies lacrymales, un **larmoiement**.
-
+![]
+![image](.attachments/d267bdbc7b1707a2acdf68044499ddcca3d2e3fd.png) 
 > **Correspondance clinique** : ces enveloppes définissent le siège des inflammations — **épisclérite** (épisclère, sous la conjonctive), **sclérite** (sclère), **kératite** (cornée), **uvéite** (uvée : iris et corps ciliaire = uvéite antérieure ; choroïde et rétine = uvéite postérieure).
 
 ## Épisclérite
