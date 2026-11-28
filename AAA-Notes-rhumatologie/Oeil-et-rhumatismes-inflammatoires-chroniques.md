@@ -12,7 +12,6 @@ Le globe oculaire est classiquement décrit comme un **contenant** — trois « 
 - **Cornée** : prolonge la sclère en avant, transparente.
 - **Limbe sclérocornéen** : jonction entre sclère et cornée.
 - La partie antérieure de la sclère est recouverte jusqu'au limbe par la **conjonctive** ; c'est dans cet intervalle que se situe l'**épisclère** (tissu conjonctif lâche vascularisé, sous-conjonctival).
-- À sa partie postérieure, la sclère présente un orifice où s'insère l'origine du nerf optique : la **tête du nerf optique** ou **papille**.
 
 #### Membrane intermédiaire ou uvée
 Constituée d'arrière en avant par :
