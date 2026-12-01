@@ -17,20 +17,15 @@ Le globe oculaire est classiquement décrit comme un **contenant** — trois « 
 Constituée d'arrière en avant par :
 - la **choroïde** : tissu essentiellement **vasculaire**, responsable de la nutrition de l'épithélium pigmentaire et des couches externes de la rétine neurosensorielle ;
 - les **corps ciliaires**, dont la portion antérieure est formée par les **procès ciliaires** — responsables de la **sécrétion d'humeur aqueuse** et siège d'insertion de la **zonule**, ligament suspenseur du cristallin — et par le **muscle ciliaire**, dont la contraction permet l'**accommodation** par changement de forme du cristallin transmis par la zonule ;
-- l'**iris**, diaphragme circulaire perforé en son centre par la **pupille** : petit diamètre à la lumière vive (**myosis**), grand diamètre à l'obscurité (**mydriase**). Le jeu pupillaire dépend du **sphincter de la pupille** et du **dilatateur de l'iris**.
+- l'**iris**, diaphragme circulaire perforé en son centre par la **pupille** 
 
 #### Membrane interne ou rétine
 - S'étend à partir du nerf optique en arrière, tapisse la face interne de la choroïde et se termine en avant par une ligne festonnée, l'**ora serrata**.
-- Deux tissus :
-  - la **rétine neurosensorielle** : premiers neurones de la voie optique — **photorécepteurs** (cônes et bâtonnets), **cellules bipolaires**, **cellules ganglionnaires** dont les axones forment les **fibres optiques**, qui se réunissent à la **papille** pour constituer le **nerf optique** ; les **vaisseaux centraux de la rétine** (artère et veine centrales) cheminent avec lui et nourrissent les couches internes ;
-  - l'**épithélium pigmentaire** : couche cellulaire monostratifiée appliquée contre la face externe de la rétine neurosensorielle.
-- **Phototransduction** assurée par les photorécepteurs en synergie avec l'épithélium pigmentaire : les articles externes contiennent des disques à **rhodopsine** (opsine + vitamine A/rétinal), « blanchie » par la lumière ; l'épithélium pigmentaire assure le renouvellement des disques par phagocytose.
-- **Bâtonnets** : vision périphérique (champ visuel) et vision nocturne. **Cônes** : vision des détails et des couleurs, regroupés dans la **macula**.
 
 ### Le contenu
 Milieux transparents permettant le passage des rayons lumineux jusqu'à la rétine.
-- **Humeur aqueuse** : liquide transparent et fluide remplissant la **chambre antérieure**, délimitée par la cornée en avant et l'iris en arrière. Sécrétée en permanence par les procès ciliaires, évacuée au niveau de l'**angle iridocornéen** à travers le **trabéculum** vers le **canal de Schlemm**, qui rejoint la circulation générale. Une gêne à l'évacuation élève la **pression intraoculaire** (normale ≤ 21 mmHg).
-- **Cristallin** : lentille **biconvexe convergente**, amarrée aux procès ciliaires par la **zonule** ; se déforme par tension ou relâchement de la zonule sous l'effet du muscle ciliaire, modifiant son pouvoir de convergence : c'est l'**accommodation** (passage de la vision de loin à la vision de près). La perte de ce pouvoir avec l'âge est la **presbytie**.
+- **Humeur aqueuse** : liquide transparent et fluide remplissant la **chambre antérieure**, délimitée par la cornée en avant et l'iris en arrière. 
+- **Cristallin** : lentille **biconvexe convergente**, amarrée aux procès ciliaires par la **zonule** 
 - **Corps vitré** : **gel transparent** entouré d'une fine membrane, la **hyaloïde**, remplissant les 4/5 de la cavité oculaire et tapissant par sa face postérieure (hyaloïde postérieure) la face interne de la rétine.
 
 ### Segments antérieur et postérieur
@@ -49,18 +44,35 @@ Milieux transparents permettant le passage des rayons lumineux jusqu'à la réti
 
 ## Épisclérite
 Inflammation **localisée à l'épisclère** (située sous la conjonctive).
-- Rougeur le plus souvent **en secteur**, plus rarement diffuse, qui **disparaît après instillation d'un collyre vasoconstricteur** (chlorhydrate de phényléphrine / Néosynéphrine®).
+- Rougeur le plus souvent **en secteur**, plus rarement diffuse, qui **disparaît après instillation d'un collyre vasoconstricteur**
 - **Douleur oculaire modérée**.
 - Examen du segment antérieur normal ; la lésion prend parfois un aspect de **relief nodulaire**.
 - Rechercher une maladie de système d'emblée si l'interrogatoire est informatif, ou en cas de récidive.
+### Etiologies : 
 
 ## Sclérite
 Inflammation **localisée à la sclère**.
 - **Douleurs oculaires importantes, dites ciliaires** : majorées à la mobilisation du globe, irradiant au-dessus et au pourtour de l'orbite, parfois dans l'oreille ou la mâchoire ; volontiers **insomniantes**, réveillant le patient en fin de nuit.
 - Rougeur **plane ou nodulaire**, localisée en secteur ou diffuse, qui **ne disparaît pas** à l'instillation du collyre vasoconstricteur.
-- **Marqueurs de gravité** : nécrose sclérale, kératite périphérique ulcérante.
+- **Marqueurs de gravité** : nécrose sclérale, **kératite périphérique ulcérante**.
 - Baisse d'acuité visuelle possible en cas de **scléro-uvéite**, de **sclérite postérieure** ou d'**effusion uvéale**.
-- Impose la recherche d'une maladie de système ou d'un processus infectieux sous-jacent (enquête biologique obligatoire) : signes articulaires (spondylarthrite ankylosante, PR, lupus), vasculaires (périartérite noueuse, granulomatose avec polyangéite, cryoglobulinémie, Behçet), digestifs (MICI), cutanés (psoriasis, lupus), bronchopulmonaires (tuberculose, polychondrite atrophiante, sarcoïdose).
+- Impose la recherche d'une maladie de système ou d'un processus infectieux sous-jacent (enquête biologique obligatoire)
+### Etiologies : 
+RICs 
+- Spondylarthrite ankylosante (+ MICI, psoriasis)
+- PR
+- Lupus
+
+Vascularites : 
+- Périartérite noueuse
+- Granulomatose avec polyangéite
+- Cryoglobulinémie
+- Behçet
+
+Maladies bronchopulmonaires 
+- Tuberculose
+- Polychondrite atrophiante
+- Sarcoïdose
 
 ### Épisclérite vs sclérite
 | | Épisclérite | Sclérite |
@@ -76,11 +88,11 @@ Inflammation **localisée à la sclère**.
 Atteinte **cornéenne**, unique ou multiple, à type d'**altération épithéliale**, d'**ulcération superficielle** ou d'**infiltration tissulaire**.
 - De survenue **brutale ou rapide et très symptomatique** dans sa présentation aiguë, ou plus **torpide**, avec des conséquences optiques souvent majorées au cours des formes chroniques.
 - Signes d'une kératite aiguë :
-  - baisse d'acuité visuelle d'importance variable selon la localisation de l'atteinte par rapport à l'axe visuel ;
-  - douleurs oculaires parfois intenses : sensation de corps étranger, piqûre, déchirure ou arrachement superficiel ;
+  - **douleurs oculaires** parfois intenses : sensation de corps étranger, piqûre, déchirure ou arrachement superficiel ;
+  - **photophobie** parfois majeure ;
+  - **blépharospasme** difficile à réprimer.
   - larmoiement réflexe ;
-  - photophobie parfois majeure ;
-  - blépharospasme difficile à réprimer.
+  - baisse d'acuité visuelle d'importance variable selon la localisation de l'atteinte par rapport à l'axe visuel ;
 
 ## Uvéite
 Le terme d'**uvéite** se décline **anatomiquement** en fonction de la localisation principale ou première du phénomène inflammatoire intraoculaire. Quand le processus touche de manière **sensiblement homogène les différents segments du globe oculaire**, on parle de **panuvéite**.
@@ -100,6 +112,7 @@ Quels qu'en soient les types anatomiques, les uvéites sont séparées en deux g
   - **précipités rétrocornéens** (rétrodescémétiques), d'aspect **fin** (non granulomateux) ou **granulomateux** — orientation étiologique.
 - L'examen du segment postérieur (vitré + fond d'œil) est **systématique** : une hyalite, une atteinte rétinienne ou choroïdienne signe une **uvéite postérieure** associée.
 - Enquête étiologique indispensable, même si elle reste négative dans un tiers à la moitié des cas.
+#### Etiologies
 
 ### Uvéite postérieure
 - Regroupe les atteintes inflammatoires et infectieuses touchant l'**uvée postérieure ou choroïde (choroïdite)**, la **rétine (rétinite)**, ou les deux tuniques (**choriorétinite** ou **rétinochoroïdite**).
@@ -107,6 +120,7 @@ Quels qu'en soient les types anatomiques, les uvéites sont séparées en deux g
 - Symptômes : **myodésopsies** (points noirs, mouches volantes, corps flottants) ou **baisse d'acuité visuelle** (progressive en cas de trouble des milieux, plus brutale en cas d'atteinte maculaire directe).
 - Diagnostic confirmé par le **fond d'œil après dilatation** (inventaire des lésions et des complications).
 - Gravité : atteinte **maculaire, vasculaire ou papillaire** potentiellement irrémédiable, puis complications **inflammatoires** (œdème maculaire cystoïde) ou **mécaniques** (décollement de rétine tractionnel ou rhegmatogène).
+#### Etiologies
 
 ### Panuvéite
 Atteinte inflammatoire **sensiblement homogène des différents segments du globe oculaire** (segment antérieur et segment postérieur).
