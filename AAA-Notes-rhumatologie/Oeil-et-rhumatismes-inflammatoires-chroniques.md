@@ -120,7 +120,7 @@ Quels qu'en soient les types anatomiques, les uvéites sont séparées en deux g
 - Symptômes : **myodésopsies** (points noirs, mouches volantes, corps flottants) ou **baisse d'acuité visuelle** (progressive en cas de trouble des milieux, plus brutale en cas d'atteinte maculaire directe).
 - Diagnostic confirmé par le **fond d'œil après dilatation** (inventaire des lésions et des complications).
 - Gravité : atteinte **maculaire, vasculaire ou papillaire** potentiellement irrémédiable, puis complications **inflammatoires** (œdème maculaire cystoïde) ou **mécaniques** (décollement de rétine tractionnel ou rhegmatogène).
-#### Etiologies
+#### Etiologies...
 
 ### Panuvéite
 Atteinte inflammatoire **sensiblement homogène des différents segments du globe oculaire** (segment antérieur et segment postérieur).
