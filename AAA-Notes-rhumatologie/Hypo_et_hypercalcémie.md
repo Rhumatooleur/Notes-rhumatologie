@@ -65,16 +65,15 @@
 
 **Hypercalcémies PTH-dépendantes (centrales)**
 
--   **HPT primaire** : adénome parathyroïdien bénin sécrétant
--   HPT tertiaire : HPT secondaire autonomisée (adénome sécrétant), calcémie élevée
+-   **HPT primaire** : adénome parathyroïdien bénin sécrétant ++++ (ou hyperplasie parathyroïdienne, cancer)
+-   HPT tertiaire : HPT secondaire autonomisée (adénome sécrétant), calcémie élevée 
 -   Hypercalcémie-hypocalciurie familiale : mutation autosomique dominante du CaSR
 -   **Lithium** : ↗ sécrétion de PTH et ↗ réabsorption de Ca
 
 _Rappel_ :
-
 -   Primaire = PTH ↗ → hypercalcémie
 -   Secondaire = réponse à une hypocalcémie chronique (carence en vit. D, insuffisance rénale, corticoïdes) → calcémie normale
--   Tertiaire = secondaire autonomisée → calcémie élevée
+-   Tertiaire = secondaire autonomisée : calcémie élevée -> à rechercher en cas de persistance d'une HPT malgré traitement de la cause secondaire
 
 **Hypercalcémies PTH-indépendantes (périphériques)**
 
