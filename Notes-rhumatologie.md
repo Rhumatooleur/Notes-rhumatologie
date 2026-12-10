@@ -22,7 +22,6 @@
 [Fractures de contrainte ](AAA-Notes-rhumatologie/Fractures%20de%20contrainte%201d045f5988be80948c53da402fe947f2.md)
 [Mastocytose](AAA-Notes-rhumatologie/Mastocytose.md)
 [Hypo et hypercalcémie](AAA-Notes-rhumatologie/Hypo_et_hypercalcémie.md)
-[Hyperparathyroïdie](AAA-Notes-rhumatologie/Hyperparathyroïdie.md)
 **Mécanique**
 [Arthrose](AAA-Notes-rhumatologie/Arthrose.md)
 [Tendinopathies](AAA-Notes-rhumatologie/Tendinopathies.md)
