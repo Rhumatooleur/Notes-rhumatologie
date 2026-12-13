@@ -11,6 +11,8 @@
 https://pmc.ncbi.nlm.nih.gov/articles/PMC4878996/
 ### MMT8 
 = testing musculaire
+A tester de 0 à 80 généralement uniquement du côté droit
+Si pas possible à droite sur un membre on fait a gauche 
 https://www.niehs.nih.gov/sites/default/files/research/resources/assets/docs/mmt8_grading_and_testing_procedures_for_the_abbreviated_8_muscle_groups_508.pdf
 MMT8 > 78 = Un des critères de maladie inactive 
 Si < 30 = signe de gravité indiquant une PEC urgente
