@@ -7,7 +7,7 @@
 ## Sclérodermie systémique
 ## Dermatomyosites 
 ### CDASI 
-= score de sévérité globale
+= score de sévérité cutanée
 https://pmc.ncbi.nlm.nih.gov/articles/PMC4878996/
 ### MMT8 
 = testing musculaire
