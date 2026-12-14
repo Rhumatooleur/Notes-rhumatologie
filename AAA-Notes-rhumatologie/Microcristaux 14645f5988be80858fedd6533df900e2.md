@@ -33,25 +33,38 @@ Traitement de fond par febuxostat
 **On peu discuter quand même un dosage systématique calcémie et PTH** peut importe l'âge. 
 ## Traitement 
 ### Formes classiques aigues
-1) 1ère intention :
-Corticothérapie orale :
-- posologie : 30 mg/j pendant 3–5 jours puis dégressif
-- attention si diabète déséquilibré
-3) 2ème intention : 
+#### Traitement de première ligne
+**1ère intention = Corticothérapie orale :**
+  - posologie : 30 mg/j pendant 3–5 jours puis dégressif
+  - attention si diabète déséquilibré
+
+**2ème intention :**
+
 Colchicine :
 - même efficacité moins bonne tolérance
 - à prioriser chez diabétique déséquilibré
 - attention fonction rénale
-AINS :
-- à éviter chez les sujets âgés
+
+AINS : à éviter chez les sujets âgés
 
 +/- Infiltration si monoarticulaire **et cause septique éliminée**
+#### En cas d'échec de la première ligne 
+Ne pas ajouter de colchicine à la corticothérapie (si colchicine non mise dès le début ne fonctionne pas)
+=> Infiltration
+=> Anakinra : Une injection par jour pendant 3 à 5 jours
 
 ### Formes chroniques persistantes / difficiles à traiter
-Colchicine au long cours 
-+/- Prednisone faible dose au long cours (5mg)
-+/- Tocilizumab 
-(Anakinra ne fonctionne pas)
+**Première intention :**
+Colchicine au long cours : 
+- 0,5 mg voire 1mg par jour selon DFG
+
+**2ème intention :**
+Tocilizumab (Latourte A et al. 2020, Carrabin S et al. présenté ACR 2024 étude rétrospective)
+
++/- Anakinra (peu de preuves)
++/- MTX (peu de preuves)
+
++/- Prednisone faible dose au long cours (5mg) : Si patient très âgé et espérance de vie faible +/- insuffisant rénal  => confort
 
 </details>
 
