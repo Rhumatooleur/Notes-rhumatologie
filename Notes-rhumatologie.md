@@ -14,6 +14,7 @@
 [Lupus](AAA-Notes-rhumatologie/Lupus.md)
 [Lupus v2 (PNDS 2024)](AAA-Notes-rhumatologie/Lupus_v2.md)
 [Gougerot](AAA-Notes-rhumatologie/Gougerot.md)
+[Rhumatismes immuno-induits](AAA-Notes-rhumatologie/RICsimmuno-induits.md)
 [Arthrites réactionnelles et autres](AAA-Notes-rhumatologie/Arthrites-réactionnelles.md)
 [Microcristaux ](AAA-Notes-rhumatologie/Microcristaux%2014645f5988be80858fedd6533df900e2.md)
 **Osseux**
