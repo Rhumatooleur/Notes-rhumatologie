@@ -37,6 +37,7 @@ Traitement de fond par febuxostat
 **1ère intention = Corticothérapie orale :**
   - posologie : 30 mg/j pendant 3–5 jours puis dégressif
   - attention si diabète déséquilibré
+  - attention si on a fortement peur d'une infection (même si on ne sait pas si c'est risqué à la différence de cortico intra articulaire)
 
 **2ème intention :**
 
@@ -44,6 +45,7 @@ Colchicine :
 - même efficacité moins bonne tolérance
 - à prioriser chez diabétique déséquilibré
 - attention fonction rénale
+- attention interractions médicamenteuses
 
 AINS : à éviter chez les sujets âgés
 
