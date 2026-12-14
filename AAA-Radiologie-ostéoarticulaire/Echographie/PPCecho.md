@@ -42,8 +42,8 @@ Déterminer combien de sites articulaires et lesquels il faut explorer en échog
 * Fibrocartilage triangulaire
 * Composant dorsal du ligament scapho-lunaire :
   *  Position : poignet en légère flexion palmaire (posé sur un flacon de gel).
-  *  Repère : partir du **tubercule de Lister**, balayer vers le bas.
-  *  Aspect : structure **fibrillaire et triangulaire** entre scaphoïde et lunatum.
+  *  Repère : partir du tubercule de Lister, balayer vers le bas.
+  *  Aspect : structure fibrillaire et triangulaire entre scaphoïde et lunatum.
 * Capsule volaire de l'articulation radio-lunaire
   
 ### Hanche
