@@ -1,1 +1,6 @@
+
+
 ![image](.attachments/e2b33f9ecda8d20130be3125cea0ac27a4ded304.jpg) 
+**Figure 1. Gestion des glucocorticoïdes dans le traitement des effets indésirables rhumatismaux liés à l'immunothérapie.** CS : corticostéroïdes ; ICI : inhibiteurs de points de contrôle immunitaire ; AINS : anti-inflammatoires non stéroïdiens ; Rheum-irAE : événement indésirable d’origine immunitaire rhumatismale ; Grade 1 : douleur, raideur et/ou faiblesse légère ; Grade 2 : douleur, raideur et/ou faiblesse modérées limitant les activités instrumentales de la vie quotidienne (AIVQ) ; Grade 3 : douleur, raideur et/ou faiblesse sévères limitant les AIVQ autonomes ; Grade 4 : conséquences potentiellement mortelles ; # Mise à jour des vaccinations, recommandations diététiques  ; * En cas d’association avec une myocardite sévère et/ou une atteinte diaphragmatique ou une dysphagie ou une myasthénie grave concomitante, un traitement supplémentaire par immunoglobulines intraveineuses, échanges plasmatiques ou biothérapies est discuté rapidement ; § dès le grade 1 ou à la semaine 3 ; % envisager une prophylaxie contre la pneumocystose.
+## Sources
+Tison A et al, Practical management of rheumatic immune-related adverse events occurring with immune checkpoint inhibitors: A narrative review, Joint Bone Spine, 2025
