@@ -18,6 +18,9 @@ Traitement de fond par febuxostat
 </details>
 <details> <summary><h1>Rhumatisme à PPC  </h1></summary> 
 
+## Epidémiologie
+## Anamnèse
+## Clinique
 ## Bilan étiologique
 * **Avant 60 ans ou lorsque la maladie est sévère**, il faut chercher un facteur de risque :
   * ATCD de traumatisme articulaire ; en moyenne 20 ans après une méniscectomie
@@ -29,11 +32,21 @@ Traitement de fond par febuxostat
 
 **On peu discuter quand même un dosage systématique calcémie et PTH** peut importe l'âge. 
 ## Traitement 
-### Formes classiques
-Colchicine 
-AINS (à éviter chez les sujets âgés)
-Corticothérapie orale (30–40 mg/j pendant 3–5 jours puis dégressif)
-+/- Infiltration si monoarticulaire et cause septique éliminée
+### Formes classiques aigues
+1) 1ère intention :
+Corticothérapie orale :
+- posologie : 30 mg/j pendant 3–5 jours puis dégressif
+- attention si diabète déséquilibré
+3) 2ème intention : 
+Colchicine :
+- même efficacité moins bonne tolérance
+- à prioriser chez diabétique déséquilibré
+- attention fonction rénale
+AINS :
+- à éviter chez les sujets âgés
+
++/- Infiltration si monoarticulaire **et cause septique éliminée**
+
 ### Formes chroniques persistantes / difficiles à traiter
 Colchicine au long cours 
 +/- Prednisone faible dose au long cours (5mg)
