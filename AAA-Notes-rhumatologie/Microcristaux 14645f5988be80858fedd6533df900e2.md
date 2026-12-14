@@ -19,12 +19,13 @@ Traitement de fond par febuxostat
 <details> <summary><h1>Rhumatisme à PPC  </h1></summary> 
 
 ## Bilan étiologique
-* **Avant 55 ans ou lorsque la maladie est sévère**, il faut chercher un facteur de risque :
+* **Avant 60 ans ou lorsque la maladie est sévère**, il faut chercher un facteur de risque :
   * ATCD de traumatisme articulaire ; en moyenne 20 ans après une méniscectomie
   * ATCDs familiaux / début très jeune : Mutation activatrice du gène HANK (très rares formes fam)
-  * Hyperparathyroïdie
+  * Hyperparathyroïdie : Ca, Ph, PTH
   * Hypomagnésémie => [Exploration d'une hypomagnésémie](Exploration_hypomagnésémie.md)
-  * Hémochromatose
+  * Hémochromatose => Ferritine + CST
+  * Hypophosphatasie => PAL à doser plusieurs fois pour confirmer
 
 **On peu discuter quand même un dosage systématique calcémie et PTH** peut importe l'âge. 
 ## Traitement 
@@ -33,9 +34,9 @@ Colchicine
 AINS (à éviter chez les sujets âgés)
 Corticothérapie orale (30–40 mg/j pendant 3–5 jours puis dégressif)
 +/- Infiltration si monoarticulaire et cause septique éliminée
-### Formes chroniques persistantes 
+### Formes chroniques persistantes / difficiles à traiter
 Colchicine au long cours 
-+/- Prednisone faible dose au long cours 
++/- Prednisone faible dose au long cours (5mg)
 +/- Tocilizumab 
 (Anakinra ne fonctionne pas)
 
@@ -50,7 +51,6 @@ Colchicine au long cours
 **Insuffisance rénale terminale avec hyperphosphorémie**
 **Hypophosphatasie** : 
 * Une hypophosphatasie doit être cherchée chez les patients présentant une maladie des calcifications tendineuses multiples et des déchaussages de dents ou des anomalies osseuses telles que rachitisme ou ostéomalacie
-
 **Sclérodermie**
 **Dermatomyosite** 
 ### Formes chroniques : 
