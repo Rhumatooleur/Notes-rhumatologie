@@ -37,18 +37,21 @@ Déterminer combien de sites articulaires et lesquels il faut explorer en échog
 
 ## 📋 Protocole de scanning échographique complet 
 
-**Poignet** : 
+### Poignet: 
 
 * Fibrocartilage triangulaire
-* Composant dorsal du ligament scapho-lunaire
+* Composant dorsal du ligament scapho-lunaire :
+  *  Position : poignet en légère flexion palmaire (posé sur un flacon de gel).
+  *  Repère : partir du **tubercule de Lister**, balayer vers le bas.
+  *  Aspect : structure **fibrillaire et triangulaire** entre scaphoïde et lunatum.
 * Capsule volaire de l'articulation radio-lunaire
   
-**Hanche**
+### Hanche
 
 *  Fibrocartilage acétabulaire
 *  Cartilage hyalin fémoral
   
-**Genou**
+### Genou
   
 * Cartilage hyalin des condyles fémoraux
 * Fibrocartilage du ménisque médial
