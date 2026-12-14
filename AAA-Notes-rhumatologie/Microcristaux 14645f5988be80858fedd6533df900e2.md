@@ -52,6 +52,7 @@ AINS : à éviter chez les sujets âgés
 Ne pas ajouter de colchicine à la corticothérapie (si colchicine non mise dès le début ne fonctionne pas)
 => Infiltration
 => Anakinra : Une injection par jour pendant 3 à 5 jours
+=> Cortico si on a commencé par la colchicine
 
 ### Formes chroniques persistantes / difficiles à traiter
 **Première intention :**
