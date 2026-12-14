@@ -309,12 +309,6 @@ gléno-huméral, qui se voit mieux sur le cliché en rotation externe
 
 </details>
 
-</details>
-<details> <summary><h1> Poignet </h1></summary> 
-
-
-</details>
-
 
 </details>
 <details> <summary><h1> Poignet </h1></summary> 
