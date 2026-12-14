@@ -210,16 +210,16 @@
         "file": "AAA-Notes-rhumatologie/Rhumatisme psoriasique.md"
       },
       {
-        "name": "Ricsimmuno Induits",
-        "file": "AAA-Notes-rhumatologie/RICsimmuno-induits.md"
-      },
-      {
         "name": "Sclérose latérale amyotrophique",
         "file": "AAA-Notes-rhumatologie/Sclerose-laterale-amyotrophique.md"
       },
       {
         "name": "Scoliose",
         "file": "AAA-Notes-rhumatologie/Scoliose.md"
+      },
+      {
+        "name": "Sources",
+        "file": "AAA-Notes-rhumatologie/RICsimmuno-induits.md"
       },
       {
         "name": "Spondyloarthrites",
