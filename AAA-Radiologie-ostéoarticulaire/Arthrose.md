@@ -344,8 +344,8 @@ Clinique :
     - une synovite
     - la palpation du lunatum est douloureuse entre l’extenseur radial du carpe et commun des doigts.
 - Testing de l’instabilité scaphoïde lunaire :
-    - Ballotement scapholunaire
-    - Manœuvre de Watson
+    - Ballotement scapholunaire : prendre les deux os et essayer de les mobiliser l'un par rapport à l'autre dans l'axe antéropostérieur. 
+    - Manœuvre de Watson : exercer un contre-appui sur le scaphoïde au niveau de son tubercule et à porter le poignet de l’inclinaison ulnaire à l’inclinaison radiale.
 
 ![IMG_0803.jpeg](Arthrose/IMG_0803.jpeg)
 
