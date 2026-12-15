@@ -21,6 +21,8 @@ Comment la trouver :
 
 **Antéro-lateral**
 Hors plan ou dans le plan selon ostéophytes et présence épanchement ou pas. 
+Comment repérer ? 
+Faire une coupe axiale du sinus du tarse puis se décaler en arrière jusqu'à visualisation de l'articulation. 
 ![image](.attachments/5759cceabbce0bc6f18911f37ede60230a3bbdb0.jpg) 
 **Postérieur**
 Hors plan
