@@ -144,7 +144,7 @@ Alendronate et Risédronate possibles si DFG 15-30 uniquement dû à l’âge sa
 ![image](.attachments/a157ceb75778951571fad03f331c485a965ec6ba.png) 
 # **Antalgie des fractures vertébrales**
 **Médicaments spécifiques :**
-Le pamidronate est efficace (étude rétrospective 60mg tous les 3 mois pendant 1 an)
+Le pamidronate est efficace (Gangji V, Clinical rheumatology, 1999 : étude rétrospective 60mg tous les 3 mois pendant 1 an => -3 points d'EVA)
 L'acide zolédronique a un effet antalgique mais différé (à partir de 4 semaines)
 Le teriparatide n'a pas montré d'efficacité
 **Cimentoplastie :** Effet antalgique probablement lié à l'effet placebo.
