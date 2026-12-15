@@ -68,6 +68,7 @@
 [Infectiologie ](AAA-Notes-rhumatologie/Infectiologie%201eb45f5988be80f4b51cff25377a24bf.md)
 [Scores d'activité selon le RIC](AAA-Notes-rhumatologie/ScoresActivité.md)
 [SFR 2026](AAA-Notes-rhumatologie/SFR-2026.md)
+
 ## Citations ✏️ 
 
 - « Microcible, macro-connerie » — A. Baillet, S. Carré
