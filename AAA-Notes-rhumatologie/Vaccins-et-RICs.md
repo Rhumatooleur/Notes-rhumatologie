@@ -75,6 +75,7 @@
     - **VZV =** chez les adultes immunocompétents de 65 ans et plus ou 18 ans et immunodéprimés (corticothérapie ou biothérapies)
         - Par shingrix
         - M0 puis rappel  M2
+        - ! pour initiation jaki si ATCD de zona haut risque de faire un zona => prophylaxie par valaciclovir jusqu'à 1 mois après le rappel 
     - **VHA et VHB** = selon facteurs de risque :
         - Voyage en zone d’endémie
         - Pour le VHB :
