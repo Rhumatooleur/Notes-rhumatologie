@@ -141,7 +141,13 @@ Alendronate et Risédronate possibles si DFG 15-30 uniquement dû à l’âge sa
 
 ## Ostéoporose masculine 
 ## Ostéoporose et cancer de prostate
-
 ![image](.attachments/a157ceb75778951571fad03f331c485a965ec6ba.png) 
+# **Antalgie des fractures vertébrales**
+**Médicaments spécifiques :**
+Le pamidronate est efficace (étude rétrospective 60mg tous les 3 mois pendant 1 an)
+L'acide zolédronique a un effet antalgique mais différé (à partir de 4 semaines)
+Le teriparatide n'a pas montré d'efficacité
+**Cimentoplastie :** Effet antalgique probablement lié à l'effet placebo.
+
 ---
 **Voir aussi (imagerie)** : [Fractures vertébrales](../AAA-Radiologie-ostéoarticulaire/Rachis/Fractures-vertébrales.md) · [Pathologies osseuses hors tumeurs](../AAA-Radiologie-ostéoarticulaire/Pathologies-osseuses-hors-tumeurs.md)
