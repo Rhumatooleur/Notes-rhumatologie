@@ -15,8 +15,3 @@ Double contour
 Spots hyperéchogènes au sein d'une hypertrohpie synoviale ou un épanchement (pas spécifique de la goutte peut être trouvé dans les autres rhumatismes microcristallins)
 Tophus = nuage iso voire hyperéchogène hétérogène avec cône d'ombre postérieur, hyperhémie périphérique
 Résorption intra-osseuse d'un tophus
-
-| nk  | sqmld  |
-|---|---|
-| zmù;d  | mzù;d  |
-|   |   |
