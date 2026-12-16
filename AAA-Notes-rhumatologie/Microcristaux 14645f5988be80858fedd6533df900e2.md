@@ -15,9 +15,11 @@ Atcd allergie allopurinol
 ### Adaptation selon la fonction rénale
 #### DFG normal
 #### DFG entre 80 et 100
-#### DFG entre 30 et 80
+#### DFG entre 60 et 80
+#### DFG entre 30 et 60
+Traitement de crise = corticoïdes 30mg par jour 
 #### DFG < 30 
-Traitement de crise => anakinra
+Traitement de crise => corticoïdes 30mg par jour en première intention (anakinra si contre indication mais attention son élimination dépend de la fonction rénale et il n'est pas dialysable)
 Prophylaxie par colchicine 0.5 mg 1 jour sur 2 (ou pas de prophylaxie car le niveau de preuve n'est pas incroyable + si on commence progressivement le traitement hypo-uricémiant ça prévient déjà les crises )
 Traitement de fond par febuxostat 
 ![image](.attachments/9526c898224bf927d1384cd58ae152427cb36d92.jpg) 
