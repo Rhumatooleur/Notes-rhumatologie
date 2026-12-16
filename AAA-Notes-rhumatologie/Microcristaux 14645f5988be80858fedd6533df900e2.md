@@ -2,14 +2,22 @@
 </details>
 <details> <summary><h1>Goutte  </h1></summary> 
   
-## Objectifs du traitement  
+## Traitement de crise
+
+## Traitement de fond
+### Objectifs du traitement  de fond
 Goutte classique : 300 micromol/l 
 Goutte tophacée sévère : 240 micromol/l 
-## Traitement 
-### Goutte et DFG normal
-### Goutte et DFG < 30 
+### Indications du febuxostat
+DFG < 30
+Patient asiatique ou afrique noire
+Atcd allergie allopurinol
+### Adaptation selon la fonction rénale
+#### Goutte et DFG normal
+
+#### Goutte et DFG < 30 
 Traitement de crise => anakinra
-Prophylaxie par colchicine 0.5mg 1 jour sur 2 
+Prophylaxie par colchicine 0.5 mg 1 jour sur 2 
 Traitement de fond par febuxostat 
 ![image](.attachments/9526c898224bf927d1384cd58ae152427cb36d92.jpg) 
 
