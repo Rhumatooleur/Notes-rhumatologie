@@ -13,14 +13,18 @@ DFG < 30
 Patient asiatique ou afrique noire
 Atcd allergie allopurinol
 ### Adaptation selon la fonction rénale
-#### Goutte et DFG normal
-
-#### Goutte et DFG < 30 
+#### DFG normal
+#### DFG entre 80 et 100
+#### DFG entre 30 et 80
+#### DFG < 30 
 Traitement de crise => anakinra
-Prophylaxie par colchicine 0.5 mg 1 jour sur 2 
+Prophylaxie par colchicine 0.5 mg 1 jour sur 2 (ou pas de prophylaxie car le niveau de preuve n'est pas incroyable + si on commence progressivement le traitement hypo-uricémiant ça prévient déjà les crises )
 Traitement de fond par febuxostat 
 ![image](.attachments/9526c898224bf927d1384cd58ae152427cb36d92.jpg) 
-
+#### Patient dialysé
+Febuxostat 80mg après la séance de dialyse (en général 3 fois par semaine donc) si l'uricémie avant dialyse est hors cible 
+#### Patient transplanté 
+**Pas d'allopurinol ou febuxostat en association à l'azathioprine** risque aplasie médullaire
 </details>
 
 </details>
