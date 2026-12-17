@@ -53,7 +53,6 @@
 ## Thérapeutiques non médicamenteuses
 [Ondes de choc](AAA-Notes-rhumatologie/Ondes_de_choc.md)
 ### Gestes et médicaments injectables 🤺 
-
 [Gestes écho guidés](AAA-Notes-rhumatologie/GestesEcho.md)
 [Injectables](AAA-Notes-rhumatologie/Injectables%201bf45f5988be806abe3cccf567c77d00.md)
 [Efficacité des infiltrations selon la pathologie et le site](AAA-Notes-rhumatologie/Effets_des_infiltrations.md)
