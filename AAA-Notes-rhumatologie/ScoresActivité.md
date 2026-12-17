@@ -5,6 +5,9 @@
 ## PPR
 ## Horton
 ## Sclérodermie systémique
+## Sjogren
+### ESSDAI
+https://maladie-autoimmune.fr/wp-content/uploads/2019/10/ESSDAI_sjogren.pdf
 ## Dermatomyosites 
 ### CDASI 
 = score de sévérité cutanée
