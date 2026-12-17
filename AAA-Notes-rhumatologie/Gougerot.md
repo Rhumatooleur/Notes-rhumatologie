@@ -12,8 +12,28 @@ Modes d’entrée variables dans la maladie :
   - Articulaires
   - Cutanés
   - Neuropathie
+  - Atteinte du SNC
   - Atteinte rénale
   - Atteinte pulmonaire
+  - Atteinte hématologique
 - Lymphome
+
+## Diagnostics différentiels 
+Sécheresse : Médicaments
+
+Parotidomégalie :
+- Lymphome
+- Sarcoïdose
+- Maladie liée aux IgG4
+
+Fatigue /douleurs : 
+- Fibromyalgie
+- Autres connectivites
+
+Atteinte extra-articulaire : 
+- Hépatite C
+- HIV
+- GVH
+- Autres connectivites
 # Traitement 
 Ianalumab => premier essai de phase 3 positif dans le gougerot 
