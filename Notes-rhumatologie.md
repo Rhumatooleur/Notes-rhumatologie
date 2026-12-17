@@ -16,7 +16,7 @@
 [Sjögren](AAA-Notes-rhumatologie/Gougerot.md)
 [Arthrites réactionnelles et autres](AAA-Notes-rhumatologie/Arthrites-réactionnelles.md)
 [Microcristaux ](AAA-Notes-rhumatologie/Microcristaux%2014645f5988be80858fedd6533df900e2.md)
-[Scores d'activité des RICs](AAA-Notes-rhumatologie/Scoresactivité.md)
+[Scores d'activité des RICs](AAA-Notes-rhumatologie/ScoresActivité.md)
 **Osseux**
 [Osteoporose](AAA-Notes-rhumatologie/Osteoporose%2017745f5988be80deb86af4289bb8373e.md)
 [Maladie de Paget ](AAA-Notes-rhumatologie/Maladie%20de%20Paget%2020a45f5988be80558275cf095100bef1.md)
