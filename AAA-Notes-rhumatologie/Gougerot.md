@@ -1,8 +1,14 @@
 # **Gougerot**
 # Définition
-Maladie auto-immune systémique 
-Destruction des glandes exocrines : syndrome sec 
-Maladie systémique : atteinte extraglandulaire (50%) : Fatigue, polyarthrite, neuropathie, atteinte rénale, pulmonaire, lymphome…
+Maladie auto-immune systémique, avec épithélite auto-immune. 
+Infiltration lymphocytaire des glandes exocrines : Xérostomie, xérophtalmie
+Atteinte extraglandulaire (50%) : Fatigue, polyarthrite, neuropathie, atteinte rénale, pulmonaire, lymphome…
+**Forme primitive**
+**Formes secondaires à :**
+- PR
+- Lupus
+- Dermatopolymyosite
+- Sclérodermie
 # Epidémiologie 
 Prévalence en 2015 : 
 - 1/1000 (diagnostic du médecin)
@@ -23,6 +29,16 @@ Modes d’entrée variables dans la maladie :
   - Atteinte pulmonaire
   - Atteinte hématologique
 - Lymphome
+
+### Schématiquement : 2 types de patients 
+| Syndrome sec<br>BGSA positive<br>Auto-Ac (anti-SSA/SSB) négatifs   | Manifestations systémiques <br>Auto-Ac positifs  |
+|---|---|
+| Plus de syndrome sec  | Moins de syndrome sec  |
+| Patients plus âgés   | Patients plus jeunes   |
+| Moins de parotidomégalie  |  Plus de parotidomégalie     |
+|  Plus d’arthralgies, syndrome douloureux et fatigue   | Plus de vascularites, leucopénies, Raynaud  |
+|  Moins de marqueurs B  | Plus de marqueurs B  |
+| **ESSDAI bas = activité faible**  | **ESSDAI haut = activité élevée**  |
 
 ## Diagnostics différentiels 
 Sécheresse : Médicaments
