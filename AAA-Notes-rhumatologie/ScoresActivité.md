@@ -7,6 +7,11 @@
 ## Sclérodermie systémique
 ## Sjogren
 ### ESSDAI
+= atteinte systémique
+Entre 0 et 5 : faible activité 
+Entre 5 et 13 : modérée 
+Sup à 13 : forte 
+MCID = 3 points 
 https://maladie-autoimmune.fr/wp-content/uploads/2019/10/ESSDAI_sjogren.pdf
 ## Dermatomyosites 
 ### CDASI 
