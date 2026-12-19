@@ -65,5 +65,33 @@ Colorations de surface oculaire
 Biopsie de glande salivaire accessoire - sialadénite lymphocytaire focale - Focus score = au moins 1 foci / 4 mm²
 Anticorps anti-SSA/Ro (+/- FR non spécifiques)
 +/- Échographie des glandes salivaires principales
-# Traitement 
-Ianalumab => premier essai de phase 3 positif dans le gougerot 
+## Critères devant faire éliminer un lymphome
+Parotidomégalie bilatérale 
+Ganglions périphériques à rechercher systématiquement
+# Prise en charge 
+## Médicamenteuse
+### Traitements du syndrome sec
+#### Oculaire
+Larmes artificielles
+#### Buccal
+Dentifrice riche en fluor (ou fluor topique autre)
+#### Pour les deux 
+Chlorhydrate de pilocarpine à 2 et 4 mg préparation magistrale
+Remboursement au titre des Maladies rares chroniques
+Remboursable à but thérapeutique en l’absence de spécialité équivalente disponible
+### Traitements de la parotidomégalie
+Si aigue bilatérale et sévère (après avoir éliminé lymphome) => corticos
+Si chronique bilatérale (après avoir éliminé lymphome) => chirurgie (en dernière intention)
+Si aigue unilatérale et sévère => éliminer une infection ou lithiase (écho) => si absente corticos < 20mg par jour pour moins d'un mois
+### Traitements de crise
+AINS pour arthralgies et arthrites
+### Traitements de fond
+**Hydroxychloroquine** pour : arthralgies, arthrite, fatigue, signes cutanés (efficacité non démontrée)
+**Methotrexate** pour arthralgies et arthrites (efficacité non démontrée)
+**Immunosupresseurs** (leflunomide, sulfazalazien, Azathioprine, Ciclosporine, Cyclophosphamide) et/ou corticoïdes à considérer selon l'activité de la maladie
+**Ianalumab** => premier essai de phase 3 positif dans le gougerot 
+**En cas de cryoglobulinémie** : 
+- Adresser en centre de référence pour bolus de cortico et échanges plasmatiques
+- Si vascularite associée : rituximab à considérer (sinon  2 essais contrôlés contre placebo négatifs)
+## Non médicamenteuse
+Exercice physique pour lutter contre la fatigue
