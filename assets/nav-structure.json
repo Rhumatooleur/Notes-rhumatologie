@@ -312,10 +312,6 @@
         "file": "AAA-Radiologie-ostéoarticulaire/Echographie/PPCecho.md"
       },
       {
-        "name": "Echoenthèses",
-        "file": "AAA-Radiologie-ostéoarticulaire/Echographie/Echoenthèses.md"
-      },
-      {
         "name": "Epaule IRM",
         "file": "AAA-Radiologie-ostéoarticulaire/Epaule-IRM.md"
       },
@@ -386,6 +382,10 @@
       {
         "name": "Lésions osseuses",
         "file": "AAA-Radiologie-ostéoarticulaire/Lésions-osseuses.md"
+      },
+      {
+        "name": "MASEI — Madrid Sonographic Enthesis Index — Traduction française",
+        "file": "AAA-Radiologie-ostéoarticulaire/Echographie/Echoenthèses.md"
       },
       {
         "name": "Mains et doigts",
