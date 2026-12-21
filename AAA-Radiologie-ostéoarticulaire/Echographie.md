@@ -3,6 +3,7 @@
 ## Protocoles de réalisation échographie
 
 [Protocole échographie pour recherche de rhumatisme psoriasique infra-clinique](Echographie/PSAecho.md)
+[Protocole échographie enthèses SPA](Echographie/Echoenthèses.md)
 [Protocole échographie pour recherche de PPC](Echographie/PPCecho.md)
 [Protocole échographie pour recherche de Goutte](Echographie/GoutteEcho.md)
 [Protocole échographie épaule](Echographie/Epauleecho.md)
