@@ -64,7 +64,7 @@
 [Inflammation et carence martiale ](AAA-Notes-rhumatologie/Inflammation%20et%20carence%20martiale%2015445f5988be8066b9f9d4bd6c4774f6.md)
 [Bases de l’ENMG](AAA-Notes-rhumatologie/Bases%20de%20l%E2%80%99ENMG%2018545f5988be80df9559ddc19d98f547.md)
 [Infectiologie ](AAA-Notes-rhumatologie/Infectiologie%201eb45f5988be80f4b51cff25377a24bf.md)
-[SFR 2026](AAA-Notes-rhumatologie/SFR2026.md)
+[SFR 2026](AAA-Notes-rhumatologie/SFR-2026.md)
 ## Citations ✏️ 
 
 - « Microcible, macro-connerie » — A. Baillet, S. Carré
