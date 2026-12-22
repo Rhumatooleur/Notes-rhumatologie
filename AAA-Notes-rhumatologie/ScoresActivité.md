@@ -1,6 +1,12 @@
 ## PR
 ## SPA
 ## Rhumatisme psoriasique
+### DAPSA : 
+Seuils d'interprétation : ≤ 4 : rémission,  4 à 14 : activité faible, 14 à 28 : activité modérée, > 28 : activité élevée
+## PASI 
+Atteinte cutanée
+### MDA (objectif global « treat-to-target »)
+État de faible activité atteint si **au moins 5 des 7 critères** sont remplis (ex. : NAD < 2, NAS < 2, PASI < 2 ou BSA < 4, EVA douleur < 15, EVA activité patient < 15, HAQ < 0,5, points d'enthèse douloureux < 2)
 ## Lupus
 ## PPR
 ## Horton
