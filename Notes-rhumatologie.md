@@ -7,16 +7,20 @@
 **Inflammatoire**
 [PR](AAA-Notes-rhumatologie/PR%2014c45f5988be8081b248ecff7e4ab0c8.md)
 [Spondyloarthrites](AAA-Notes-rhumatologie/Spondyloarthrites.md)
-[Œil et rhumatismes inflammatoires chroniques](AAA-Notes-rhumatologie/Oeil-et-rhumatismes-inflammatoires-chroniques.md)
+
 [PPR](AAA-Notes-rhumatologie/PPR%201d545f5988be80ebaec8d04995865623.md)
 [ACG](AAA-Notes-rhumatologie/ACG.md)
 [Rhumatisme psoriasique](AAA-Notes-rhumatologie/Rhumatisme%20psoriasique.md)
 [Lupus](AAA-Notes-rhumatologie/Lupus.md)
 [Lupus v2 (PNDS 2024)](AAA-Notes-rhumatologie/Lupus_v2.md)
 [Sjögren](AAA-Notes-rhumatologie/Gougerot.md)
-[Arthrites réactionnelles et autres](AAA-Notes-rhumatologie/Arthrites-réactionnelles.md)
-[Microcristaux ](AAA-Notes-rhumatologie/Microcristaux%2014645f5988be80858fedd6533df900e2.md)
 [Scores d'activité des RICs](AAA-Notes-rhumatologie/ScoresActivité.md)
+**Manifestations extra-articulaires des RICs ou maladies associées**
+[Arthrites réactionnelles et autres](AAA-Notes-rhumatologie/Arthrites-réactionnelles.md)
+[Œil et rhumatismes inflammatoires chroniques](AAA-Notes-rhumatologie/Oeil-et-rhumatismes-inflammatoires-chroniques.md)
+[Dermatoses neutrophiliques](AAA-Notes-rhumatologie/Dermatoses-neutrophiliques.md)
+**Microcristaux**
+[Microcristaux ](AAA-Notes-rhumatologie/Microcristaux%2014645f5988be80858fedd6533df900e2.md)
 **Osseux**
 [Osteoporose](AAA-Notes-rhumatologie/Osteoporose%2017745f5988be80deb86af4289bb8373e.md)
 [Maladie de Paget ](AAA-Notes-rhumatologie/Maladie%20de%20Paget%2020a45f5988be80558275cf095100bef1.md)
