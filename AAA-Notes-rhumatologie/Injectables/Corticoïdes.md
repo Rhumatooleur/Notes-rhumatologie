@@ -16,4 +16,14 @@ Localisations contre-indiquées :
 *** 
 **Avantage de l'hydrocortancyl** et pourquoi il est le dernier à être utilisé au rachis : **ne cristallise pas** et donc moindre risque d'emboles vasculaires. 
 
+| Corticoïdes injectables |     |     |     |
+| :---: |     |     |     | :---: | :---: | :---: |
+| **Produit** | **Sites** | **Durée de persistance locale** | **Remarques** |
+| **Acétate de prednisolone 2,5 %  <br>([ordonnance](https://www.ordotype.fr/ordonnances-types/infiltration-acetate-de-prednisolone))** | -   Rachis :<br>    -   épidural par voie postérieure (hors région cervicale),<br>    -   interapophysaire postérieur.<br>-   Articulations périphériques :<br>    -   intra-articulaire,<br>    -   péri-articulaire. | 8 jours | Posologie théorique maximale par injection : 2 mL |
+| **Dexaméthasone  <br>([ordonnance](https://www.ordotype.fr/ordonnances-types/infiltration-dexamethasone))** | -   Rachis :<br>    -   épidural par voie postérieure, ([hors AMM](https://www.ordotype.fr/pathologies/prescription-hors-amm)),<br>    -   épidural par voie foraminale, ([hors AMM](https://www.ordotype.fr/pathologies/prescription-hors-amm),<br>    -   interapophysaire postérieur ([hors AMM](https://www.ordotype.fr/pathologies/prescription-hors-amm)).<br>-   Articulations périphériques :<br>    -   intra-articulaire ([hors AMM](https://www.ordotype.fr/pathologies/prescription-hors-amm)),<br>    -   péri-articulaire. | Quelques jours | -   |
+| **Dipropionate de β-méthasone, phosphate disodique de β-méthasone  <br>([ordonnance](https://www.ordotype.fr/ordonnances-types/infiltration-betamethasone))** | Articulations périphériques :<br><br>-   intra-articulaire,<br>-   péri-articulaire. | 8 jours | Sites superficiels à éviter (risque d'atrophie cutanée et de dépigmentation) |
+| **β-méthasone 4 mg/1 mL** | Articulations périphériques :<br><br>-   intra-articulaire,<br>-   péri-articulaire. | Quelques jours | -   |
+| **Triamcinolone acétonide 40 mg/1 mL  <br>([ordonnance](https://www.ordotype.fr/ordonnances-types/infiltration-triamcinolone))** | Intra-articulaire sur articulation périphérique | 10 jours |     |
+| **Héxacétonide de triamcinolone 2 %  <br>([ordonnance](https://www.ordotype.fr/ordonnances-types/infiltration-hexacetonide))** | Intra-articulaire sur articulation périphérique | 30 jours | -   Injection **intra-articulaire stricte** (risque de nécrose cutanée).<br>-   Plus à risque de réaction à microcristaux.<br>-   À privilégier dans les rhumatismes inflammatoires chroniques. |
+
 
