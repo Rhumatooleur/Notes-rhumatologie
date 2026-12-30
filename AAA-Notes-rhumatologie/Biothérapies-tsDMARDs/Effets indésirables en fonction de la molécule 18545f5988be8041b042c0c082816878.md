@@ -1,16 +1,22 @@
 # **Effets indésirables en fonction de la molécule**
 
-anti TNF :
+## anti TNF :
 
-- Effets indésirables :
+Effets indésirables :
     - CBC, probablement pas de sur risque d’autres cancers
-    - Démyélinisation centrale ou périphérique (neuropathies démyélinisante) :
-        - Mérite une IRM de l'encéphale et où nerf optique si centrale ou un ENMG si périphérique
+    - Démyélinisation centrale ou périphérique (neuropathies démyélinisante) : Mérite une IRM de l'encéphale et où nerf optique si centrale ou un ENMG si périphérique
 
-Anti jak :
+## Anti IL-17
+Candidoses parfois sévères 
 
-- Effets indésirables :
+## Anti jak :
+
+Effets indésirables :
     - thrombose veineuse profonde, EP
+    - risque cardiovasculaire 
     - zona ++++
+    - diverticulite
     - Sur risque de cancers cutanés
-- Algorithmes dispo pour les patients chez qui on ne doit pas les prescrire (recos SFR)
+
+Algorithme thérapeutique de la SFR 2024 pour la décision de prescrire des JAKI dans la PR selon le risque cardiovasculaire
+  ![image](.attachments/dd7a51a2fd43f0b0b1dffb16ea232a0d2c3b6577.png) 
