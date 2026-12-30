@@ -1,4 +1,7 @@
 ## PR
+### DAS 28
+### CDAI
+A privilégier sous tocilizumab (pas de CRP ou VS dans le score)
 ## SPA
 ## Rhumatisme psoriasique
 ### DAPSA : 
