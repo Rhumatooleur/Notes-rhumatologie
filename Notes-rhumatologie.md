@@ -47,7 +47,7 @@
 [Biothérapies et tsDMARDs ](AAA-Notes-rhumatologie/Bioth%C3%A9rapies%20et%20tsDMARDs%2014945f5988be804f8c7acd60734c1a9a.md)
 [Corticothérapie](AAA-Notes-rhumatologie/Corticoth%C3%A9rapie%20orale%201bf45f5988be80f0a065ff59aea27690.md)
 [AINS](AAA-Notes-rhumatologie/AINS.md)
-
+[Antalgiques](AAA-Notes-rhumatologie/Antalgiques.md)
 ### Initiation des traitements
 [Bilan à l'initiation d'une probable corticothérapie prolongée](AAA-Notes-rhumatologie/Initiation%20corticoth%C3%A9rapie%20prolong%C3%A9e.md)
 [Initiation colchicine et hypo-uricémiants](AAA-Notes-rhumatologie/Initiation%20colchicine%20et%20hypo-uric%C3%A9miants.md)
